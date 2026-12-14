@@ -1,17 +1,8 @@
 <?xml version="1.0" encoding="UTF-8"?>
-<!-- http://www.phpunit.de/manual/current/en/appendixes.configuration.html -->
-<phpunit
-        colors                      = "true"
-        convertErrorsToExceptions   = "true"
-        convertNoticesToExceptions  = "true"
-        convertWarningsToExceptions = "true"
-        bootstrap                   = "./test/bootstrap.php"
-        >
-
+<phpunit bootstrap="test/bootstrap.php" colors="true" cacheResult="false">
     <testsuites>
-        <testsuite name="All tests">
+        <testsuite name="VP-tree">
             <directory>test</directory>
         </testsuite>
     </testsuites>
-
 </phpunit>
